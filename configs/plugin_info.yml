@@ -25,6 +25,7 @@ plugins:
         - "baldursgate3"
 
   collection-installer:
+    manifest: "https://raw.githubusercontent.com/ModOrganizer2/modorganizer-collection-installer/main/manifest.json"
     nexus:
       slug: 'site'
       mod_id: 2350
